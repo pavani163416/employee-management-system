@@ -1,0 +1,31 @@
+/* styles for add employee page */
+.add-employee-shell {
+  max-width: 600px;
+  margin: 0 auto;
+}
+.add-employee-card {
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  background-color: #ffffff;
+}
+.add-employee-header {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #3b3b3b;
+}
+.add-employee-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+.add-employee-stats .stat {
+  text-align: center;
+}
+.add-employee-stats .stat .number {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.add-employee-form input {
+  margin-bottom: 15px;
+}

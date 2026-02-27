@@ -1,0 +1,221 @@
+.home-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-topbar {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    left: 16px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    z-index: 10;
+}
+
+.home-team {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--dark-1);
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid var(--light-2);
+    padding: 8px 12px;
+    border-radius: 9999px;
+}
+
+.home-userbtn {
+    width: 44px;
+    height: 44px;
+    border-radius: 9999px;
+    border: 1px solid var(--light-2);
+    background: rgba(255, 255, 255, 0.9);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.home-userbtn i {
+    font-size: 22px;
+    color: var(--dark-1);
+}
+
+.home-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;          /* allow children to use full width */
+    justify-content: flex-start;   /* start from top rather than centre vertically */
+    text-align: center;           /* headings still centred */
+    padding: 24px;
+}
+
+/* limit width of filter row and stats so they don't become too wide */
+.dashboard-filters,
+.home-stats {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;               /* center the groups */
+}
+
+.dashboard-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.dashboard-filters input,
+.dashboard-filters select {
+    flex: 1 1 200px;              /* allow items to grow/shrink but maintain min width */
+    max-width: 400px;
+}
+
+.home-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.home-title {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: clamp(24px, 4vw, 40px);
+    color: var(--dark-1);
+}
+
+.home-subtitle {
+    margin: 10px 0 0;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 500;
+    font-size: clamp(14px, 2.2vw, 18px);
+    color: var(--dark-2);
+}
+
+.home-dropdown {
+    border-radius: 12px;
+    border: 1px solid var(--light-2);
+    padding: 0;
+    min-width: min(280px, calc(100vw - 32px));
+    max-width: calc(100vw - 32px);
+    transform: translate(0px, 46px);
+    position: absolute;
+    inset: 0px 0px auto auto;
+    margin: 0px;
+}
+
+@media (max-width: 480px) {
+    .home-topbar {
+        top: 12px;
+        right: 12px;
+        left: 12px;
+    }
+}
+
+.home-userline {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.home-userline i {
+    font-size: 28px;
+    color: var(--dark-2);
+}
+
+.home-username {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--dark-1);
+}
+
+.home-userdetail {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--dark-2);
+}
+
+/* dashboard-specific decorations */
+.dashboard-filters input,
+.dashboard-filters select {
+    max-width: 250px;
+}
+
+.home-stats .stat {
+    background: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    min-width: 120px;
+}
+
+.employee-table th, .employee-table td {
+    vertical-align: middle;
+}
+
+.employee-table .btn {
+    padding: 2px 6px;
+    font-size: 0.75rem;
+}
+
+@media (max-width: 768px) {
+    .dashboard-filters {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.home-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.home-stats .stat .display-5 {
+    font-family: 'Poppins', sans-serif;
+}
+
+.onboarding-snapshot {
+    text-align: left;
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.snapshot-progress {
+    width: 100%;
+    height: 10px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: #e9ecef;
+}
+
+.snapshot-progress-fill {
+    height: 100%;
+    background: #198754;
+    transition: width 0.2s ease;
+}
+
+.snapshot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+}
+
+.snapshot-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    border: 1px solid #edf0f2;
+    border-radius: 8px;
+    background: #fafbfc;
+}
+
+/* deleted page-container, using bootstrap classes for fluid layout */

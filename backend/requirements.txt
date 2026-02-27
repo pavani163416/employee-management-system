@@ -1,0 +1,13 @@
+﻿asgiref
+certifi
+charset-normalizer
+django
+django-cors-headers
+djangorestframework
+idna
+requests
+sqlparse
+tzdata
+urllib3
+gunicorn
+mysqlclient
